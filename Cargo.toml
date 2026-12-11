@@ -1,0 +1,19 @@
+[package]
+name = "velox"
+version = "0.1.0"
+edition = "2024"
+description = "Velox: A fast, open-source cross-platform browser built in Rust with Chromium engine support for Chrome extensions."
+license = "MIT OR Apache-2.0"
+authors = ["Velox Contributors"]
+
+[dependencies]
+cef = "158"
+
+# Optional future deps for custom UI chrome
+# winit = "0.30"
+# egui = "0.31"
+# or gpui for a modern native UI
+
+[package.metadata.cef.bundle]
+helper_name = "velox_helper"
+resources_path = "resources"
